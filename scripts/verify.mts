@@ -223,68 +223,6 @@ for (const u of ['ines', 'dilara', 'default']) {
   ok(`letters/${u}.json exists for ?user=${u}`, files.includes(`${u}.json`))
 }
 
-// ------------------------------------------------------------ audio themes
-
-console.log('\n--- audio themes (public/audio/themes.json + lib/audio-theme.ts) ---')
-
-const themeMod = await import(join(ROOT, 'src/lib/audio-theme.ts'))
-
-const themesRaw = JSON.parse(readFileSync(join(ROOT, 'public/audio/themes.json'), 'utf8'))
-const themes = themeMod.sanitizeThemes(themesRaw)
-
-ok('themes.json sanitizes to at least one theme', Object.keys(themes).length > 0)
-ok('default theme id exists', themes[themeMod.DEFAULT_THEME_ID] !== undefined)
-ok('a built-in fallback always resolves', themeMod.FALLBACK_THEME.scale.length > 0)
-ok('the fallback scale is never empty', themeMod.FALLBACK_THEME.sequence.length > 0)
-
-for (const [id, theme] of Object.entries(themes)) {
-  ok(`${id}: scale is non-empty and audible (20-8000 Hz)`,
-    theme.scale.length > 0 && theme.scale.every((f) => f >= 20 && f <= 8000))
-  ok(`${id}: every sequence index is in range for the scale`,
-    theme.sequence.every((i) => i >= 0 && i < theme.scale.length))
-  ok(`${id}: tempo is sane`, theme.stepSeconds >= 0.05 && theme.stepSeconds <= 4)
-  ok(`${id}: waveform is valid`, ['sine', 'square', 'sawtooth', 'triangle'].includes(theme.waveform))
-  ok(`${id}: volumes within 0-1`,
-    theme.noteVolume <= 1 && theme.bassVolume <= 1 &&
-    theme.defaultMusicVolume <= 1 && theme.defaultEffectsVolume <= 1)
-  ok(`${id}: lowpass within 200-16000`, theme.lowpass >= 200 && theme.lowpass <= 16000)
-  ok(`${id}: bass divisor cannot divide by zero`, theme.bassDivisor >= 1)
-}
-
-// Theme ids referenced by letter files must actually resolve.
-const letterDir = join(ROOT, 'public/letters')
-for (const file of readdirSync(letterDir).filter((f) => f.endsWith('.json'))) {
-  const body = JSON.parse(readFileSync(join(letterDir, file), 'utf8'))
-  const id = body.audioTheme
-  if (id === undefined) {
-    ok(`${file}: no audioTheme falls back to ${themeMod.DEFAULT_THEME_ID}`,
-      themes[themeMod.DEFAULT_THEME_ID] !== undefined)
-  } else {
-    ok(`${file}: audioTheme "${id}" resolves`, themes[id] !== undefined)
-  }
-}
-
-console.log('\n--- hostile theme JSON is rejected, not trusted ---')
-ok('null is not a theme', themeMod.sanitizeTheme('x', null) === null)
-ok('a theme with no scale is rejected', themeMod.sanitizeTheme('x', { scale: [] }) === null)
-ok('a non-object is rejected', themeMod.sanitizeTheme('x', 'nope') === null)
-ok('a bad waveform falls back to triangle',
-  themeMod.sanitizeTheme('x', { scale: [440], waveform: 'kazoo' })?.waveform === 'triangle')
-ok('an out-of-range sequence index is clamped',
-  (themeMod.sanitizeTheme('x', { scale: [440, 880], sequence: [99] })?.sequence ?? [0])[0] <= 1)
-ok('a non-numeric tempo falls back',
-  themeMod.sanitizeTheme('x', { scale: [440], stepSeconds: 'fast' })?.stepSeconds === 0.42)
-ok('a zero bassDivisor is clamped to 1',
-  themeMod.sanitizeTheme('x', { scale: [440], bassDivisor: 0 })?.bassDivisor === 1)
-ok('out-of-range volumes are clamped',
-  themeMod.sanitizeTheme('x', { scale: [440], noteVolume: 9 })?.noteVolume === 1)
-ok('a NaN volume falls back to the default',
-  themeMod.sanitizeTheme('x', { scale: [440], noteVolume: null })?.noteVolume === 0.18)
-ok('garbage themes.json yields an empty map',
-  Object.keys(themeMod.sanitizeThemes('not an object')).length === 0)
-ok('an unsafe theme id is dropped',
-  Object.keys(themeMod.sanitizeThemes({ '../../etc/passwd': { scale: [440] } })).length === 0)
-
 // ---------------------------------------------------------------- effects
 
 console.log('\n--- letter effects (lib/effects.ts) ---')
@@ -310,8 +248,8 @@ ok('everything invalid yields none', fx.sanitizeEffects([1, 2, {}]).length === 0
 
 // Effects in the shipped letters must all be names the renderer knows.
 const effectDays: string[] = []
-for (const file of readdirSync(letterDir).filter((f) => f.endsWith('.json'))) {
-  const body = JSON.parse(readFileSync(join(letterDir, file), 'utf8'))
+for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+  const body = JSON.parse(readFileSync(join(dir, file), 'utf8'))
   for (const [day, letter] of Object.entries(body.days as Record<string, Record<string, unknown>>)) {
     if (letter.effects === undefined) continue
     effectDays.push(`${file}:${day}`)
@@ -468,73 +406,6 @@ const dense = Array.from({ length: lib.EXTENDED_DAYS }, (_, i) => orns.ornamentP
 const maxR = Math.max(...dense.map((p) => Math.hypot(p[0], p[2])))
 ok(`the extended tree stays within the camera's reach (max radius ${maxR.toFixed(2)} < 10)`,
   maxR < 10)
-
-// ----------------------------------------------- the reveal audio clash
-
-console.log('\n--- reveal: music must wait out the bell ---')
-
-// audio.ts reaches for `window` only inside functions, and its `ensure()` bails out
-// cleanly when there is no AudioContext, so the module is safe to import here. A
-// minimal window stub is enough to observe *when* a start is scheduled, which is
-// the thing that was wrong.
-const realWindow = (globalThis as Record<string, unknown>).window
-;(globalThis as Record<string, unknown>).window = {
-  setTimeout: (fn: () => void, ms: number) => {
-    void fn
-    scheduled.push(ms)
-    return scheduled.length
-  },
-  clearTimeout: () => {},
-  setInterval: () => 0,
-  clearInterval: () => {},
-  // store.ts wires the cross-tab `storage` listener at module scope.
-  addEventListener: () => {},
-  removeEventListener: () => {},
-}
-
-const scheduled: number[] = []
-const au = await import(join(ROOT, 'src/lib/audio.ts'))
-
-// 6 notes, 220ms apart, 1s decay => the last note ends 2.1s in.
-ok('the bell length is derived, and is 2100ms', au.BELL_DURATION_MS === 2100)
-
-// Must come before any hold: the hold is module state that expires on its own in
-// real time, and the stub below never lets a clock advance, so measuring the
-// ordinary case after a hold would only measure the hold again.
-scheduled.length = 0
-au.tryAutostart(5)
-ok('with nothing ringing, music starts immediately', (scheduled[0] ?? 1e9) < 20, `+${scheduled[0]}ms`)
-
-// The regression: at the reveal the scene mounts (music autostarts) in the same tick
-// the bell fires. Without a hold, music started on top of the arpeggio.
-scheduled.length = 0
-au.holdMusicFor(au.BELL_DURATION_MS)
-ok('a hold is reported as outstanding', au.musicHoldRemaining() > 0)
-au.tryAutostart(5)
-ok('autostart is scheduled no earlier than the bell finishes',
-  scheduled.length === 1 && scheduled[0] >= au.BELL_DURATION_MS - 20,
-  `scheduled at +${scheduled[0]}ms, bell is ${au.BELL_DURATION_MS}ms`)
-ok('autostart is delayed, not merely reordered',
-  (scheduled[0] ?? 0) > 1000, `scheduled at +${scheduled[0]}ms`)
-
-// The gesture rescue runs from the effects path, so it must respect the hold too.
-scheduled.length = 0
-au.unlockAudio(5)
-ok('the gesture rescue also waits out a ringing effect',
-  scheduled.length === 0 || scheduled[0] >= au.BELL_DURATION_MS - 20,
-  `scheduled at +${scheduled[0]}ms`)
-
-// Pausing during the hold must not let music arrive later anyway.
-scheduled.length = 0
-au.holdMusicFor(au.BELL_DURATION_MS)
-au.tryAutostart(5)
-au.stopMusic()
-scheduled.length = 0
-ok('stopping cancels a start that was waiting on a hold', scheduled.length === 0)
-
-// Restoring: nothing below this point needs the stub.
-if (realWindow === undefined) delete (globalThis as Record<string, unknown>).window
-else (globalThis as Record<string, unknown>).window = realWindow
 
 console.log(`\n${fail === 0 ? 'ALL PASS' : `${fail} FAILURES`}  (${pass} passed)`)
 process.exit(fail === 0 ? 0 : 1)

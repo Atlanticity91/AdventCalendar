@@ -1,8 +1,8 @@
 import { useMemo, useState, type CSSProperties } from 'react'
 import { Badge, BadgeDefs } from './Badge'
 import { SoundPanel } from './SoundPanel'
-import { currentDay, dayCount } from '../lib/date'
-import { useMusicOn } from '../lib/audio'
+import { dayCount } from '../lib/date'
+import { useSoundPrefs } from '../lib/store'
 import './Tray.css'
 
 export type TrayTab = 'badges' | 'tickets' | 'sound'
@@ -28,7 +28,7 @@ interface TrayProps {
 export function Tray({ opened, extended = false, tickets, used, onSelectDay }: TrayProps) {
   const total = dayCount(extended)
   const [tab, setTab] = useState<TrayTab | null>(null)
-  const musicOn = useMusicOn()
+  const sound = useSoundPrefs()
 
   // Tapping the active tab closes the tray.
   const toggle = (key: TrayTab) => setTab((prev) => (prev === key ? null : key))
@@ -52,9 +52,7 @@ const subtitle =
       ? `${acquired} / ${total} acquired`
       : tab === 'tickets'
         ? `${acquiredTickets} / ${tickets.size} acquired · ${usedCount} used`
-        : musicOn
-          ? 'Music on'
-          : 'Music off'
+        : `Effects ${Math.round(sound.effects * 100)}%`
 
   return (
     <>
@@ -126,7 +124,7 @@ const subtitle =
                 })
               ))}
 
-            {tab === 'sound' && <SoundPanel day={currentDay(new Date(), extended)} />}
+            {tab === 'sound' && <SoundPanel />}
           </div>
         </aside>
 

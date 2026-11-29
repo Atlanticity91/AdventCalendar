@@ -5,16 +5,13 @@ import { Tray } from './ui/Tray'
 import { Countdown } from './ui/Countdown'
 import { LetterList } from './ui/LetterList'
 import { SceneBoundary } from './ui/SceneBoundary'
-import { MusicPrompt } from './ui/MusicPrompt'
 import { TOAST_DURATION, Toast, type ToastState } from './ui/Toast'
 import { useQueryParam, useUser } from './hooks/QueryURLParam'
 import { useLetters } from './hooks/useLetters'
-import { useAudioTheme } from './hooks/useAudioTheme'
 import { useNow } from './hooks/useNow'
 import {
   DEFAULT_ADVENT_YEAR,
   canOpen,
-  currentDay,
   dayCount,
   decemberStart,
   opensOn,
@@ -23,7 +20,7 @@ import {
 } from './lib/date'
 import { hasWebGL } from './lib/webgl'
 import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion'
-import { BELL_DURATION_MS, holdMusicFor, setAudioTheme, tryAutostart, unlockAudio } from './lib/audio'
+import { unlockAudio } from './lib/audio'
 import { markOpened, markUsed, useOpened, useUsed } from './lib/store'
 import type { LetterContent } from './lib/letters-types'
 import type { EffectName } from './lib/effects'
@@ -64,14 +61,6 @@ function App() {
   const opened = useOpened(user)
   const usedTickets = useUsed(user)
 
-  // Resolved from the letter file's `audioTheme` flag. Always returns a theme,
-  // falling back to `classic` if the id does not resolve.
-  const audioTheme = useAudioTheme(letters?.audioTheme)
-
-  useEffect(() => {
-    setAudioTheme(audioTheme)
-  }, [audioTheme])
-
   // Countdown to 1 December of the configured year. There is no skip and no year
   // rollover: at 1 December it reaches zero and is gone permanently, leaving the
   // calendar fully open — including through January of the following year.
@@ -86,19 +75,6 @@ function App() {
     if (!showCountdown || secondsToStart > 60) return
     void import('./scene/Scene')
   }, [showCountdown, secondsToStart])
-
-  // Music starts by itself when the tree appears, not before: the countdown is a
-  // silent waiting screen, and starting audio behind it would be pointless.
-  //
-  // Deferred by a frame on purpose. Creating an AudioContext during commit is
-  // work the browser may refuse anyway, and emitting the music state straight
-  // from the effect body would re-render subscribers mid-commit.
-  const musicDay = currentDay(new Date(), extended)
-  useEffect(() => {
-    if (showCountdown) return
-    const id = window.setTimeout(() => tryAutostart(musicDay), 0)
-    return () => window.clearTimeout(id)
-  }, [showCountdown, musicDay])
 
   const [openDay, setOpenDay] = useState<number | null>(null)
   // Day currently flying off to the tray, and the day that has actually been
@@ -201,21 +177,15 @@ const handleListOpenDay = useCallback((day: number | null) => {
   const handleUseTicket = useCallback(
     (id: string) => {
       markUsed(user, id)
-      // A tear is a user gesture, so this is also the right moment to let the
-      // browser start the AudioContext — and to rescue the music if the autoplay
-      // attempt was refused.
-      unlockAudio(currentDay(new Date(), extended))
+      // A tear is a user gesture, so this is the right moment to let the browser
+      // start the AudioContext for the tear sound.
+      unlockAudio()
     },
-    [extended, user],
+    [user],
   )
 
-  // The reveal reuses the day-25 celebration rather than reimplementing it.
+  // The reveal is a one-shot: show the tree and fire the bell.
   const handleReveal = useCallback(() => {
-    // Claim the bus before the bell rings. Music also starts on this same tick —
-    // the scene mounts as the countdown goes — and a melody landing on top of a
-    // six-note arpeggio is a clash, not a celebration. The hold is derived from the
-    // bell's own length, so it stays correct if the notes ever change.
-    holdMusicFor(BELL_DURATION_MS)
     setRevealed(true)
     setRevealRun(1)
     setEffectRun((n) => n + 1)
@@ -278,6 +248,7 @@ const handleListOpenDay = useCallback((day: number | null) => {
                 leavingDay={leavingDay}
                 letterOpen={openDay !== null}
                 onOrnamentClick={handleOrnamentClick}
+                onContextLost={() => setSceneFailed(true)}
               />
             </SceneBoundary>
           </Suspense>
@@ -319,10 +290,6 @@ const handleListOpenDay = useCallback((day: number | null) => {
         used={usedTickets}
         onSelectDay={openLetter}
       />
-
-      {/* Appears only when the browser refused to autoplay, and hides itself as
-          soon as music is really playing. */}
-      <MusicPrompt day={musicDay} />
 
       {/* The letter's own effects, and nothing else. This used to be
           `revealed ? revealEffects : content.effects` — but `revealed` stays true

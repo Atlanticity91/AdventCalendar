@@ -84,7 +84,7 @@ export function opensOn(day: number): string {
 
 /**
  * Day number reached so far, or 0 before it starts. Drives the "today's ornament"
- * glow and the music's day seed.
+ * glow.
  *
  * In December this is the date. On 1 January it is day 32, but only when the
  * calendar is `extended` — otherwise the extra day does not exist.

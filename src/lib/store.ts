@@ -188,18 +188,11 @@ export function useUsed(user: string): ReadonlySet<string> {
 // ---------- sound prefs (separate small key, not per-user) ----------
 
 export interface SoundPrefs {
-  music: number
   effects: number
-  /**
-   * Whether music should be playing. Defaults to true so it starts on its own
-   * where the browser permits; only becomes false once someone deliberately
-   * turns it off, which is the signal never to autostart again for them.
-   */
-  musicWanted: boolean
 }
 
 const VOL_KEY = 'vol'
-const DEFAULT_SOUND: SoundPrefs = { music: 0.4, effects: 0.8, musicWanted: true }
+const DEFAULT_SOUND: SoundPrefs = { effects: 0.8 }
 
 const clamp01 = (n: number) => (Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : 0)
 
@@ -207,15 +200,14 @@ function sanitizeSound(raw: unknown): SoundPrefs {
   if (raw === null || typeof raw !== 'object') return { ...DEFAULT_SOUND }
   const o = raw as Record<string, unknown>
   return {
-    music: typeof o.music === 'number' ? clamp01(o.music) : DEFAULT_SOUND.music,
+    // Older data may still carry `music` / `musicWanted`; they are ignored now
+    // that background music is gone.
     effects: typeof o.effects === 'number' ? clamp01(o.effects) : DEFAULT_SOUND.effects,
-    musicWanted:
-      typeof o.musicWanted === 'boolean' ? o.musicWanted : DEFAULT_SOUND.musicWanted,
   }
 }
 
 function sameSound(a: SoundPrefs, b: SoundPrefs): boolean {
-  return a.music === b.music && a.effects === b.effects && a.musicWanted === b.musicWanted
+  return a.effects === b.effects
 }
 
 const soundStore = createStore<SoundPrefs>(VOL_KEY, sanitizeSound, sameSound)
@@ -224,17 +216,14 @@ export function useSoundPrefs(): SoundPrefs {
   return useSyncExternalStore(soundStore.subscribe, soundStore.get, soundStore.get)
 }
 
-export function setVolume(kind: 'music' | 'effects', value: number): void {
+export function setEffectsVolume(value: number): void {
   const cur = soundStore.get()
-  soundStore.set({ ...cur, [kind]: clamp01(value) })
+  const effects = clamp01(value)
+  if (cur.effects === effects) return
+  soundStore.set({ ...cur, effects })
 }
 
-export function setMusicWanted(on: boolean): void {
-  if (soundStore.get().musicWanted === on) return
-  soundStore.set({ ...soundStore.get(), musicWanted: on })
-}
-
-/** Read prefs outside React — the step-8 audio engine needs this. */
+/** Read prefs outside React — the audio engine needs this. */
 export function getSoundPrefs(): SoundPrefs {
   return soundStore.get()
 }

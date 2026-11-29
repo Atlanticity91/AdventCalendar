@@ -17,8 +17,6 @@ export interface LettersFile {
   languages: string[]
   /** Carried through but nothing branches on it yet — see PROGRESS.md. */
   extended: boolean
-  /** Id of a theme in public/audio/themes.json. Absent means `classic`. */
-  audioTheme?: string
   days: ReadonlyMap<number, LetterContent>
 }
 
@@ -93,7 +91,6 @@ function sanitizeFile(raw: unknown): LettersFile | null {
       ? o.languages.filter((l): l is string => typeof l === 'string')
       : [],
     extended: o.extended === true,
-    ...(typeof o.audioTheme === 'string' && o.audioTheme ? { audioTheme: o.audioTheme } : {}),
     days,
   }
 }

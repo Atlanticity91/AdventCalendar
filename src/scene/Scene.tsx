@@ -26,6 +26,12 @@ interface SceneProps {
    *  modal is the main dizziness trigger, so it stops for as long as the letter is up. */
   letterOpen?: boolean
   onOrnamentClick: (day: number) => void
+  /**
+   * The canvas lost its WebGL context (driver reset, out of GPU memory, a phone
+   * reclaiming backgrounds). R3F does not recover from that here, so the caller
+   * switches to the text list instead of leaving a blue canvas on screen.
+   */
+  onContextLost?: () => void
 }
 
 // Ensure camera aspect ratio updates on window resize
@@ -49,6 +55,7 @@ export function Scene({
   leavingDay = null,
   letterOpen = false,
   onOrnamentClick,
+  onContextLost,
 }: SceneProps) {
   const total = dayCount(extended)
   const now = new Date()
@@ -65,7 +72,26 @@ export function Scene({
 
   return (
     <div style={{ position: 'fixed', inset: 0 }}>
-      <Canvas camera={{ position: [4, 4, 4], fov: 50 }}>
+      <Canvas
+        camera={{ position: [4, 4, 4], fov: 50 }}
+        onCreated={({ gl }) => {
+          const canvas = gl.domElement
+          let lost = false
+          canvas.addEventListener('webglcontextlost', () => {
+            lost = true
+            // R3F also force-loses the context when the canvas unmounts, and the
+            // browser sometimes restores one by itself. Only a loss that is still
+            // in effect two seconds later, on a canvas that is still on screen,
+            // counts as a failure worth falling back for.
+            window.setTimeout(() => {
+              if (lost && canvas.isConnected) onContextLost?.()
+            }, 2000)
+          })
+          canvas.addEventListener('webglcontextrestored', () => {
+            lost = false
+          })
+        }}
+      >
         <color attach="background" args={['#0b1230']} />
         <fog attach="fog" args={['#0b1230', 10, 25]} />
 

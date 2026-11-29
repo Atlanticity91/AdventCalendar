@@ -142,40 +142,29 @@ ok('localStorage.clear() resets that store', eq(S.getAdvent('tab3'), { opened: [
 ok('localStorage.clear() resets every store', eq(S.getAdvent('ines'), { opened: [], used: [] }))
 
 console.log('\n--- sound prefs (separate key, clamped) ---')
-const DEF = { music: 0.4, effects: 0.8, musicWanted: true }
-ok('defaults are music .4 / effects .8 and music wanted', eq(S.getSoundPrefs(), DEF))
-S.setVolume('music', 0.75)
-ok('setVolume updates state', eq(S.getSoundPrefs(), { music: 0.75, effects: 0.8, musicWanted: true }))
-ok('persisted under "vol"', eq(JSON.parse(mem['vol']), { music: 0.75, effects: 0.8, musicWanted: true }))
+const DEF = { effects: 0.8 }
+ok('defaults are effects .8', eq(S.getSoundPrefs(), DEF))
+S.setEffectsVolume(0.75)
+ok('setEffectsVolume updates state', eq(S.getSoundPrefs(), { effects: 0.75 }))
+ok('persisted under "vol"', eq(JSON.parse(mem['vol']), { effects: 0.75 }))
 ok('the vol key is separate from advent keys', mem['advent:vol'] === undefined)
-S.setVolume('music', 5)
-ok('clamped above 1', S.getSoundPrefs().music === 1)
-S.setVolume('effects', -3)
+S.setEffectsVolume(5)
+ok('clamped above 1', S.getSoundPrefs().effects === 1)
+S.setEffectsVolume(-3)
 ok('clamped below 0', S.getSoundPrefs().effects === 0)
-S.setVolume('music', Number.NaN)
-ok('NaN becomes 0 rather than corrupt', S.getSoundPrefs().music === 0)
-mem['vol'] = JSON.stringify({ music: 'loud', effects: 0.5 })
+S.setEffectsVolume(Number.NaN)
+ok('NaN becomes 0 rather than corrupt', S.getSoundPrefs().effects === 0)
+mem['vol'] = JSON.stringify({ effects: 'loud' })
 storageListener?.({ key: 'vol', newValue: mem['vol'] })
-ok('a non-numeric volume sanitized back to the default',
-  eq(S.getSoundPrefs(), { music: 0.4, effects: 0.5, musicWanted: true }))
+ok('a non-numeric effects volume sanitized back to the default',
+  eq(S.getSoundPrefs(), { effects: 0.8 }))
 
-console.log('\n--- musicWanted: the opt-out must survive a reload ---')
-// This is what stops the autostart nagging someone who deliberately muted it.
-S.setMusicWanted(false)
-ok('setMusicWanted(false) is stored', S.getSoundPrefs().musicWanted === false)
-ok('and persisted, so a reload keeps it off',
-  JSON.parse(mem['vol']).musicWanted === false)
-mem['vol'] = JSON.stringify({ music: 0.4, effects: 0.8 })
+console.log('\n--- legacy music keys in stored prefs are ignored ---')
+mem['vol'] = JSON.stringify({ music: 0.9, effects: 0.5, musicWanted: false })
 storageListener?.({ key: 'vol', newValue: mem['vol'] })
-ok('a stored object missing musicWanted falls back to wanted (older data)',
-  S.getSoundPrefs().musicWanted === true)
-mem['vol'] = JSON.stringify({ musicWanted: 'yes' })
-storageListener?.({ key: 'vol', newValue: mem['vol'] })
-ok('a non-boolean musicWanted falls back to true rather than blocking audio',
-  S.getSoundPrefs().musicWanted === true)
-S.setMusicWanted(false)
-ok('setting the same value again does not churn the reference',
-  (() => { const a = S.getSoundPrefs(); S.setMusicWanted(false); return S.getSoundPrefs() === a })())
+ok('only the effects volume is kept', eq(S.getSoundPrefs(), { effects: 0.5 }))
+ok('setting the same effects volume again does not churn the reference',
+  (() => { const a = S.getSoundPrefs(); S.setEffectsVolume(0.5); return S.getSoundPrefs() === a })())
 
 console.log(`\n${fail === 0 ? 'ALL PASS' : `${fail} FAILURES`}  (${pass} passed)`)
 process.exit(fail === 0 ? 0 : 1)

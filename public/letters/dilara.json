@@ -5,7 +5,6 @@
     "en"
   ],
   "extended": true,
-  "audioTheme": "midnight",
   "days": {
     "1": {
       "title": "Day 1",
@@ -134,7 +133,7 @@
       "text": "Placeholder for day 26 - replace with the real letter."
     },
     "27": {
-      "title": "Day 27",
+      "title": "Sicaklik",
       "text": "Placeholder for day 27 - replace with the real letter."
     },
     "28": {
@@ -146,15 +145,15 @@
       "text": "Placeholder for day 29 - replace with the real letter."
     },
     "30": {
-      "title": "Day 30",
+      "title": "Geri sayim",
       "text": "Placeholder for day 30 - replace with the real letter."
     },
     "31": {
-      "title": "Day 31",
+      "title": "Yilbasi Gecesi",
       "text": "Placeholder for day 31 - replace with the real letter."
     },
     "32": {
-      "title": "Day 32",
+      "title": "Yeni Bir Baslangic",
       "text": "Placeholder for day 32, which is 1 January of next year - the extra day an extended calendar gets. Replace with the real letter."
     }
   }

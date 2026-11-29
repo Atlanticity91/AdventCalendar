@@ -111,6 +111,42 @@ button {
 
 .boot-error {
   color: var(--gold);
+  opacity: 1;
+}
+
+.boot-card {
+  max-width: min(420px, 86vw);
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  text-align: center;
+}
+
+.boot-title {
+  margin: 0;
+  font: 600 16px var(--sans);
+  color: var(--snow);
+}
+
+.boot-detail {
+  margin: 0;
+  font: 13px/1.5 var(--sans);
+  color: var(--locked-light);
+  overflow-wrap: anywhere;
+}
+
+.boot-reload {
+  padding: 8px 18px;
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  background: none;
+  color: var(--gold);
+  font: 600 14px var(--sans);
+  cursor: pointer;
+}
+
+.boot-reload:hover {
+  background: rgba(242, 193, 78, 0.12);
 }
 
 @media (prefers-reduced-motion: reduce) {

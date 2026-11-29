@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef } from 'react'
 import { playBells, playBoom, playPop, playWhistle, unlockAudio } from '../lib/audio'
-import { currentDay } from '../lib/date'
 import { mulberry32 } from '../lib/rng'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import type { EffectName } from '../lib/effects'
@@ -120,9 +119,8 @@ export function Effects({ effects, runId }: EffectsProps) {
     clearTimers()
     if (effects.length === 0) return
 
-    // A letter opening is a user gesture, so this is where Web Audio unlocks —
-    // and where music is rescued if the autoplay attempt was refused earlier.
-    unlockAudio(currentDay(new Date()))
+    // A letter opening is a user gesture, so this is where Web Audio unlocks.
+    unlockAudio()
     // Re-seed per run so a replay is not pixel-identical to the last one.
     rand.current = mulberry32(runId + 1)
 
