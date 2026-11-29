@@ -5,11 +5,15 @@
     "fr"
   ],
   "extended": false,
-  "audioTheme": "celesta",
   "days": {
     "1": {
       "title": "Day 1",
-      "text": "Placeholder for Ines, day 1 — replace with the real letter."
+      "text": "Le merch de Lalila n'était pas disponible pour la blague mais étant une égérie CK, Voici un compromis et un nouvelle essayage",
+      "ticket": {
+        "id": "ck",
+        "label": "Un nouvelle ensemble",
+        "note": "Colis Calvin Klein à ouvrir sans préavis"
+      }
     },
     "2": {
       "title": "Day 2",
@@ -26,7 +30,12 @@
     },
     "3": {
       "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter."
+      "text": "Placeholder for day 3 - replace with the real letter.",
+      "ticket": {
+        "id": "potter",
+        "label": "Une aventure cozy",
+        "note": "Cozy Sticker Ville à récupérer dans le colis Amazon"
+      }
     },
     "4": {
       "title": "Day 4",
