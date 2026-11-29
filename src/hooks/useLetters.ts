@@ -59,6 +59,10 @@ function sanitizeDay(raw: unknown): LetterContent | null {
     }
   }
 
+  if (typeof o.spotify === 'string' && o.spotify) letter.spotify = o.spotify
+
+  if (typeof o.author === 'string' && o.author) letter.author = o.author
+
   return letter
 }
 
