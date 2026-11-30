@@ -11,7 +11,7 @@
       "text": "\"Pour ce qui est de l'avenir, il ne s'agit pas de le prévoir, mais de le rendre possible.\"",
       "author": "Antoine de Saint-Exupéry",
       "spotify": "https://open.spotify.com/intl-fr/track/3it2BvJfyhPEWF3kD2TZJ1?si=04c89e01cbd54dd9",
-      "effects": [ "confetti" ]
+      "effects": [ "confetti", "bell" ]
     },
     "2": {
       "title": "Magie",
@@ -175,7 +175,8 @@
     "24": {
       "title": "Veille de Noël",
       "text": "\"On est déjà le 24... J'espère que ce soir tu vas pouvoir profiter des tiens et savourer l'instant.\"",
-      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4",
+      "effects": [ "bell" ]    
     },
     "25": {
       "title": "Joyeux Noël",

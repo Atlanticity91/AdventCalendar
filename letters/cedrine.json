@@ -1,5 +1,5 @@
 {
-  "name": "Cédrine",
+  "name": "Smut Smut Cédrine",
   "year": 2026,
   "languages": [
     "fr"
@@ -14,127 +14,151 @@
       "effects": [ "confetti" ]
     },
     "2": {
-      "title": "Day 2",
-      "text": "Placeholder for Ines, day 2 — replace with the real letter.",
-      "ticket": {
-        "id": "hc",
-        "label": "Hot chocolate",
-        "note": "Cream included, any evening"
-      },
-      "effects": [
-        "confetti"
-      ],
-      "image": "media/shared-placeholder.png"
+      "title": "Citation",
+      "text": "\"Bienvenue dans mon monde d'ombres. Ici, ce ne sont pas les monstres qui font peur, c'est la façon dont on apprend à les aimer.\"",
+      "author" : "The Ritual (Shantel Tessier)"
     },
     "3": {
-      "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter.",
-      "ticket": {
-        "id": "potter",
-        "label": "Une aventure cozy",
-        "note": "Cozy Sticker Ville à récupérer dans le colis Amazon"
-      }
+      "title": "Citation",
+      "text": "\"Je déteste la façon dont il me fixe. Comme s'il connaissait déjà tous mes secrets... et comptait en créer de nouveaux.\"",
+      "author" : "The Predator (RuNyx)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/3M0lSi5WW79CXQamgSBIjx?si=5b78b90b114244fe"
     },
     "4": {
-      "title": "Day 4",
-      "text": "Placeholder for day 4 - replace with the real letter."
+      "title": "Film",
+      "text": "Pour plonger sans détour dans le jeu des dominations et du désir assumé : \"365 Jours (Netflix 2020)\" ; ou le refuge rassurant de l'enfance avec \"Harry Potter\"."
     },
     "5": {
-      "title": "Day 5",
-      "text": "Placeholder for day 5 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Nous avons joué avec le feu, et maintenant nous regardons la pièce entière brûler sans aucune envie d'éteindre les flammes.\"",
+      "author" : "Den of Vipers (K.A. Knight)"
     },
     "6": {
-      "title": "Day 6",
-      "text": "Placeholder for day 6 - replace with the real letter."
+      "title": "Action",
+      "text": "Pose-toi sous ton plaid avec un chocolat ou un vin chaud en lisant un passage interdit.",
+      "ticket": {
+        "id": "sweet",
+        "label": "Pause interdite",
+        "note": "Le feu de la passion ou la douceur du sucre"
+      }
     },
     "7": {
-      "title": "Day 7",
-      "text": "Placeholder for day 7 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Pourquoi devrais-je en choisir un seul alors qu'ils complètent tous une partie différente de mon âme brisée ?\"",
+      "author" : "The Bonds That Tie (J. Bree)"
     },
     "8": {
-      "title": "Day 8",
-      "text": "Placeholder for day 8 - replace with the real letter."
+      "title": "Film",
+      "text": "Quand le désir vire à l'obsession avec \"Obsession (Série Netflix 2023)\" ; ou la grande épopée épique et réconfortante du \"Seigneur des Anneaux\".",
+      "spotify" : "https://open.spotify.com/intl-fr/track/5Y6nVaayzitvsD5F7nr3DV?si=0f75ae305a524a22"
     },
     "9": {
-      "title": "Day 9",
-      "text": "Placeholder for day 9 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Il a pris mon âme, l'a disséquée, et m'a rendu exactement ce dont j'avais besoin pour survivre.\"",
+      "author" : "God of Malice (Rina Kent)"
     },
     "10": {
-      "title": "Day 10",
-      "text": "Placeholder for day 10 - replace with the real letter."
+      "title": "Film",
+      "text": "Entre regards indiscrets et faux-semblants avec \"The Voyeurs (2021)\" ; ou l'aventure flamboyante en haute mer avec \"Pirates des Caraïbes\"."
     },
     "11": {
-      "title": "Day 11",
-      "text": "Placeholder for day 11 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Dans ce jeu de dupes, je ne sais plus si je suis le chasseur ou la proie... et honnêtement, je m'en fiche.\"",
+      "author" : "Mindf*ck Series (S.T. Abby)"
     },
     "12": {
-      "title": "Day 12",
-      "text": "Placeholder for day 12 - replace with the real letter.",
+      "title": "Citation",
+      "text": "\"On ne protège pas une reine en la mettant dans une cage, on s'installe à ses côtés avec nos armes.\"",
+      "author" : "Ruthless Boys of the Zodiac (Caroline Peckham & Susanne Valenti)",
       "ticket": {
-        "id": "walk",
-        "label": "Winter walk",
-        "note": "One walk, snacks provided"
+        "id": "no_limits",
+        "label": "Sans limite",
+        "note": "Un caprice assumé, sans aucune justification"
       }
     },
     "13": {
-      "title": "Day 13",
-      "text": "Placeholder for day 13 - replace with the real letter."
+      "title": "Film",
+      "text": "Un classique vénéneux, machiavélique et sexy : \"Wild Things (Sexcrimes 1998)\" ; ou les contrées féeriques : \"Le monde de Narnia\"."
     },
     "14": {
-      "title": "Day 14",
-      "text": "Placeholder for day 14 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Il y a une beauté vénéneuse dans les choses mortelles qu'on s'interdit de toucher.\"",
+      "author" : "Neon Gods (Katee Robert)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/0PDUDa38GO8lMxLCRc4lL1?si=ee5efdf020ce43a8"
     },
     "15": {
-      "title": "Day 15",
-      "text": "Placeholder for day 15 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Je ne t'ai pas sauvée pour te rendre plus faible. Je t'ai gardée pour moi parce que personne d'autre ne saura t'apprivoiser.\"",
+      "author": "Haunting Adeline (H.D. Carlton)"
     },
     "16": {
-      "title": "Day 16",
-      "text": "Placeholder for day 16 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Je ne négocie pas avec mes démons, je danse avec eux.\"",
+      "author" : "Vicious (L.J. Shen)"
     },
     "17": {
-      "title": "Day 17",
-      "text": "Placeholder for day 17 - replace with the real letter."
+      "title": "Film",
+      "text": "L'atmosphère onirique et troublante d'\"Eyes Wide Shut (1999)\" ; ou la douceur mélancolique et tendre d'\"Edward aux mains d'argent (1990)\"."
     },
     "18": {
-      "title": "Day 18",
-      "text": "Placeholder for day 18 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Le prince charmant est une illusion. Donnez-moi plutôt le méchant qui brûlerait le monde pour moi.\"",
+      "author" : "Villains & Virtues (A.K. Caggiano)",
+      "ticket": {
+        "id": "bad_intentions",
+        "label": "Mauvaises intentions",
+        "note": "À utiliser quand l'envie de désobéir prend le dessus"
+      }
     },
     "19": {
-      "title": "Day 19",
-      "text": "Placeholder for day 19 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Si tu dois être mon châtiment, alors je pécherai toute ma vie.\"",
+      "author" : "God of Wrath (Rina Kent)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/5FVd6KXrgO9B3JPmC8OPst?si=d07880349f814b4e"
     },
     "20": {
-      "title": "Day 20",
-      "text": "Placeholder for day 20 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Chaque centimètre de ta peau est une terre promise que j'ai l'intention de conquérir.\"",
+      "author" : "The Dare (Harley Laroux)"
     },
     "21": {
-      "title": "Day 21",
-      "text": "Placeholder for day 21 - replace with the real letter."
+      "title": "Action",
+      "text": "Choisis le chapitre le plus intense de ta lecture en cours et savoure-le sans te presser, verre à la main.",
+      "ticket": {
+        "id": "dark_chapter",
+        "label": "Chapitre sous tension",
+        "note": "À lire loin des regards indiscrets"
+      }
     },
     "22": {
-      "title": "Day 22",
-      "text": "Placeholder for day 22 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Ce soir, il n'y a plus de règles, seulement le jeu qu'on a choisi d'accepter.\"",
+      "author" : "King of Pride (Ana Huang)"
     },
     "23": {
-      "title": "Day 23",
-      "text": "Placeholder for day 23 - replace with the real letter.",
+      "title": "Film",
+      "text": "Sur la dernière ligne droite, les masques tombent avec \"Cinquante Nuances plus sombres\" ; ou la tendresse inattendue de \"La Belle et la Bête\".",
       "effects": [
         "firework"
       ]
     },
     "24": {
-      "title": "Day 24",
-      "text": "Placeholder for day 24 - replace with the real letter.",
+      "title": "Veille de Noël",
+      "text": "\"Ce soir, les monstres font une trêve... mais seulement jusqu'à ce que les lumières s'éteignent.\"",
+      "author" : "A Court of Mist and Fury (Sarah J. Maas)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/5yJaXWIErrrsjQ3J0eR5aK?si=9fa98793a86044f4",
+      "effects": [ "bell" ]
+    },
+    "25": {
+      "title": "OH Oh oh !",
+      "text": "Que ton sapin soit décoré... et que tes lectures de l'an prochain soient encore plus sombres et torrides. Profite bien de tes nouveaux livres !",
+      "author" : "Joyeux Noël !",
+      "spotify" : "https://open.spotify.com/intl-fr/track/4kqK1KMqRFQqPrli5mhl2M?si=3dcc17242c924148",
       "effects": [
         "confetti",
         "bell",
         "firework"
       ]
-    },
-    "25": {
-      "title": "Day 25",
-      "text": "Placeholder for day 25 (Christmas Day) - replace with the real letter."
     }
   }
 }
