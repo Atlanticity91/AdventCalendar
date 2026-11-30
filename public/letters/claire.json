@@ -156,7 +156,8 @@
       "title": "Douce veille",
       "text": "Le bonheur n'est pas une destination à atteindre, mais une maison où revenir.",
       "author": "Auteur Inconnu",
-      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4",
+      "effects": [ "bell" ]
     },
     "25": {
       "title": "Joyeux Noël",

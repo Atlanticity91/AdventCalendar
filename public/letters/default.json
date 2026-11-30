@@ -33,7 +33,7 @@
     },
     "6": {
       "title": "Rêves",
-      "text": "La persévérance paie. Accroche-toi à tes rêves, ils sont à portée de main. "
+      "text": "La persévérance paie. Accroche-toi à tes rêves, ils sont à portée de main."
     },
     "7": {
       "title": "Action",
@@ -148,14 +148,15 @@
       ]
     },
     "24": {
-      "title": "Day 24",
+      "title": "Tic-Tac",
       "text": "Le bonheur n'est pas une destination à atteindre, mais une maison où revenir.",
       "author" : "Auteur Inconnu",
-      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4",
+      "effects": [ "bell" ]
     },
     "25": {
-      "title": "Day 25",
-      "text": "\"Après le voyage, l'arrivée. Que cette journée soit remplie de chaleur, de rires et de tout l'amour que tu mérites\"",
+      "title": "OH Oh oh !",
+      "text": "\"Après le voyage, l'arrivée. Que cette journée soit remplie de chaleur, de rires et de tout l'amour que tu mérites.\"",
       "author" : "Joyeux Noël !",
       "spotify" : "https://open.spotify.com/intl-fr/track/0oPdaY4dXtc3ZsaG17V972?si=754ca4bc1bb7407b",
       "effects": [
