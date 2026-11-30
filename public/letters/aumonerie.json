@@ -7,133 +7,162 @@
   "extended": false,
   "days": {
     "1": {
-      "title": "Début du voyage",
-      "text": "\"Le véritable voyage de découverte ne consiste pas à chercher de nouveaux paysages, mais à avoir de nouveaux yeux.\"",
-      "author" : "Marcel Proust",
-      "effects": [ "confetti" ]
-    },
-    "2": {
-      "title": "Day 2",
-      "text": "Placeholder for Ines, day 2 — replace with the real letter.",
-      "ticket": {
-        "id": "hc",
-        "label": "Hot chocolate",
-        "note": "Cream included, any evening"
-      },
+      "title": "Entrer dans l'Avent",
+      "text": "\"Veillez donc, car vous ne savez ni le jour ni l'heure.\"",
+      "author": "Évangile selon saint Matthieu (Mt 25, 13)",
+      "spotify": "https://open.spotify.com/intl-fr/track/4BkkWC9Ev4V8jRAw9oJL1r?si=ebe14ea286e64699",
       "effects": [
         "confetti"
-      ],
-      "image": "media/shared-placeholder.png"
+      ]
+    },
+    "2": {
+      "title": "Parole",
+      "text": "\"Ta parole est une lampe à mes pieds, une lumière sur mon sentier.\"",
+      "author": "Psaume 119, 105"
     },
     "3": {
-      "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter.",
-      "ticket": {
-        "id": "potter",
-        "label": "Une aventure cozy",
-        "note": "Cozy Sticker Ville à récupérer dans le colis Amazon"
-      }
+      "title": "Prière",
+      "text": "Seigneur, apaise mes pensées aujourd'hui et apprends-moi à écouter ta voix dans le silence.",
+      "author": "Prière du matin"
     },
     "4": {
-      "title": "Day 4",
-      "text": "Placeholder for day 4 - replace with the real letter."
+      "title": "Parole",
+      "text": "\"Le Seigneur est ma lumière et mon salut : de qui aurais-je crainte ?\"",
+      "author": "Psaume 27, 1"
     },
     "5": {
-      "title": "Day 5",
-      "text": "Placeholder for day 5 - replace with the real letter."
+      "title": "Petit mot",
+      "text": "L'Avent n'est pas une course effrénée, mais un pas lent vers la lumière. Prends le temps d'ouvrir ton cœur.",
+      "author": "Chemin de l'Avent"
     },
     "6": {
-      "title": "Day 6",
-      "text": "Placeholder for day 6 - replace with the real letter."
-    },
-    "7": {
-      "title": "Day 7",
-      "text": "Placeholder for day 7 - replace with the real letter."
-    },
-    "8": {
-      "title": "Day 8",
-      "text": "Placeholder for day 8 - replace with the real letter."
-    },
-    "9": {
-      "title": "Day 9",
-      "text": "Placeholder for day 9 - replace with the real letter."
-    },
-    "10": {
-      "title": "Day 10",
-      "text": "Placeholder for day 10 - replace with the real letter."
-    },
-    "11": {
-      "title": "Day 11",
-      "text": "Placeholder for day 11 - replace with the real letter."
-    },
-    "12": {
-      "title": "Day 12",
-      "text": "Placeholder for day 12 - replace with the real letter.",
+      "title": "2e dimanche de l'Avent",
+      "text": "\"Préparez le chemin du Seigneur, rendez droits ses sentiers.\" — Deuxième bougie allumée : la paix du cœur.",
+      "author": "Évangile selon saint Marc (Mc 1, 3)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/0FWxqzsHQENaRL8NX6L1qP?si=7f844411efa8467a",
       "ticket": {
-        "id": "walk",
-        "label": "Winter walk",
-        "note": "One walk, snacks provided"
+        "id": "avent_paix",
+        "label": "Paix et réconciliation",
+        "note": "Un geste d'apaisement ou un pardon accordé"
       }
     },
+    "7": {
+      "title": "Parole",
+      "text": "\"Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi je vous procurerai le repos.\"",
+      "author": "Évangile selon saint Matthieu (Mt 11, 28)"
+    },
+    "8": {
+      "title": "Prière",
+      "text": "Marie, toi qui as dit oui dans la confiance, guide mes pas et garde ma maison dans la douceur.",
+      "author": "À Notre-Dame"
+    },
+    "9": {
+      "title": "Petit mot",
+      "text": "Une parole douce ou un regard attentif peut éclairer toute la journée de quelqu'un qui doute.",
+      "author": "Esprit de service"
+    },
+    "10": {
+      "title": "Parole",
+      "text": "\"Tout ce qui a été écrit autrefois l'a été pour notre instruction, afin que, par la persévérance et le réconfort des Écritures, nous ayons l'espérance.\"",
+      "author": "Épître aux Romains (Rm 15, 4)"
+    },
+    "11": {
+      "title": "Prière",
+      "text": "Seigneur, fais de moi un instrument de ta paix là où règne la fatigue, la hâte ou l'inquiétude.",
+      "author": "Prière de confiance"
+    },
+    "12": {
+      "title": "Parole",
+      "text": "\"Cherchez d'abord le Royaume et sa justice, et tout cela vous sera donné par surcroît.\"",
+      "author": "Évangile selon saint Matthieu (Mt 6, 33)"
+    },
     "13": {
-      "title": "Day 13",
-      "text": "Placeholder for day 13 - replace with the real letter."
+      "title": "3e dimanche de l'Avent (Gaudete)",
+      "text": "\"Soyez toujours dans la joie du Seigneur ; je le redis : soyez dans la joie.\" — Troisième bougie allumée : la joie qui approche.",
+      "author": "Épître aux Philippiens (Ph 4, 4)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/06I1ntNiODI58ztbWQWKhl?si=e53357e02ba341ab",
+      "ticket": {
+        "id": "avent_joie",
+        "label": "Dimanche de la Joie",
+        "note": "Partager un sourire ou un geste fraternel"
+      }
     },
     "14": {
-      "title": "Day 14",
-      "text": "Placeholder for day 14 - replace with the real letter."
+      "title": "Petit mot",
+      "text": "La joie chrétienne ne nie pas les épreuves : elle rappelle qu'aucune nuit n'est plus forte que la promesse.",
+      "author": "Espérance en chemin"
     },
     "15": {
-      "title": "Day 15",
-      "text": "Placeholder for day 15 - replace with the real letter."
+      "title": "Parole",
+      "text": "\"Voici que la vierge concevra et enfantera un fils ; on lui donnera le nom d'Emmanuel, qui se traduit : Dieu-avec-nous.\"",
+      "author": "Évangile selon saint Matthieu (Mt 1, 23)"
     },
     "16": {
-      "title": "Day 16",
-      "text": "Placeholder for day 16 - replace with the real letter."
+      "title": "Prière",
+      "text": "Viens, Seigneur Jésus, visiter nos foyers, consoler ceux qui souffrent et raviver notre espérance.",
+      "author": "Invocation de l'Avent"
     },
     "17": {
-      "title": "Day 17",
-      "text": "Placeholder for day 17 - replace with the real letter."
+      "title": "Parole",
+      "text": "\"Car rien n'est impossible à Dieu.\"",
+      "author": "Évangile selon saint Luc (Lc 1, 37)"
     },
     "18": {
-      "title": "Day 18",
-      "text": "Placeholder for day 18 - replace with the real letter."
+      "title": "Petit mot",
+      "text": "Chaque petite attention discrète est comme une lampe allumée dans l'attente de Noël.",
+      "author": "Lumière de l'Avent"
     },
     "19": {
-      "title": "Day 19",
-      "text": "Placeholder for day 19 - replace with the real letter."
+      "title": "Parole",
+      "text": "\"Le peuple qui marchait dans les ténèbres a vu se lever une grande lumière.\"",
+      "author": "Livre d'Isaïe (Is 9, 1)"
     },
     "20": {
-      "title": "Day 20",
-      "text": "Placeholder for day 20 - replace with the real letter."
+      "title": "4e dimanche de l'Avent",
+      "text": "\"Voici la servante du Seigneur ; que tout m'advienne selon ta parole.\" — Quatrième bougie allumée : l'accueil et l'amour.",
+      "author": "Évangile selon saint Luc (Lc 1, 38)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/084gCyTMI5bugeNyq1UwuD?si=47742f2e31a0470f",
+      "ticket": {
+        "id": "avent_accueil",
+        "label": "Accueil et disponibilité",
+        "note": "Offrir du temps et une écoute vraie"
+      }
     },
     "21": {
-      "title": "Day 21",
-      "text": "Placeholder for day 21 - replace with the real letter."
+      "title": "Prière",
+      "text": "Seigneur, prépare mon cœur à t'accueillir non seulement dans la fête, mais dans la simplicité du quotidien.",
+      "author": "Préparation intérieure"
     },
     "22": {
-      "title": "Day 22",
-      "text": "Placeholder for day 22 - replace with the real letter."
+      "title": "Parole",
+      "text": "\"Et toi, Bethléem, terre de Juda, tu n'es certes pas le dernier parmi les chefs-lieux de Juda, car de toi sortira un chef qui sera le berger d'Israël.\"",
+      "author": "Évangile selon saint Matthieu (Mt 2, 6)"
     },
     "23": {
-      "title": "Day 23",
-      "text": "Placeholder for day 23 - replace with the real letter.",
+      "title": "Petit mot",
+      "text": "Les derniers jours de l'Avent nous invitent à faire place : moins de bruit superflu, plus de présence vraie.",
+      "author": "À la porte de Noël",
       "effects": [
         "firework"
       ]
     },
     "24": {
-      "title": "Day 24",
-      "text": "Placeholder for day 24 - replace with the real letter.",
+      "title": "Veille de Noël — Messe",
+      "text": "\"Aujourd'hui vous est né un Sauveur, qui est le Christ, le Seigneur, dans la ville de David.\" — En route pour la messe de la Nativité.",
+      "author": "Évangile selon saint Luc (Lc 2, 11)",
+      "spotify" : "https://open.spotify.com/intl-fr/track/6bL6GvxxM1FLly5KLY0qmZ?si=7bbab1d847074cf4",
+      "effects": [ "bell" ]
+    },
+    "25": {
+      "title": "Noël du Seigneur",
+      "text": "Seigneur Jésus, Enfant de paix, bénis nos familles, relève les cœurs blessés et fais grandir entre nous une paix durable et fraternelle.",
+      "author": "Prière dans l'esprit du Pape",
+      "spotify": "https://open.spotify.com/intl-fr/track/20uAKfYWDLeueiGXNqiPfL?si=4a52b04a616c4308",
       "effects": [
         "confetti",
         "bell",
         "firework"
       ]
-    },
-    "25": {
-      "title": "Day 25",
-      "text": "Placeholder for day 25 (Christmas Day) - replace with the real letter."
     }
   }
 }
