@@ -19,7 +19,8 @@
     },
     "3": {
       "title": "Douceur",
-      "text": "Prends cinq minutes aujourd'hui rien que pour toi. Respire profondément, souris et laisse redescendre la pression."
+      "text": "Prends cinq minutes aujourd'hui rien que pour toi. Respire profondément, souris et laisse redescendre la pression.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/2j1fFjWHCI9KJSwcuYAOyF?si=6ddd08e9a2094bfd"
     },
     "4": {
       "title": "Action",
@@ -37,7 +38,8 @@
     },
     "6": {
       "title": "Rêves",
-      "text": "La persévérance paie. Accroche-toi à tes rêves et à tes envies, ils sont à portée de main."
+      "text": "La persévérance paie. Accroche-toi à tes rêves et à tes envies, ils sont à portée de main.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/37nOpaUof3d4Xsmr6moAiI?si=2201498e6009476a"
     },
     "7": {
       "title": "Action",
@@ -56,7 +58,8 @@
     },
     "9": {
       "title": "Élan",
-      "text": "Fais un pas à la fois. Même les petits progrès et les petites victoires t'emmènent vers de grandes choses."
+      "text": "Fais un pas à la fois. Même les petits progrès et les petites victoires t'emmènent vers de grandes choses.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/10SRMwb9EuVS1K9rYsBfHQ?si=13c57e90e5c548d9"
     },
     "10": {
       "title": "Citation",
@@ -99,7 +102,8 @@
     },
     "16": {
       "title": "Encouragement",
-      "text": "Ne laisse jamais personne ni le doute te faire oublier ta valeur. Tu comptes énormément."
+      "text": "Ne laisse jamais personne ni le doute te faire oublier ta valeur. Tu comptes énormément.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/2X3UgVLSA4wYriGIQyYmMA?si=50548516ae694b2a"
     },
     "17": {
       "title": "Action",
@@ -145,7 +149,8 @@
       "text": "C'est normal de ne pas être au top tous les jours. Sois douce avec toi-même, tu fais déjà de ton mieux.",
       "effects": [
         "firework"
-      ]
+      ],
+      "spotify" : "https://open.spotify.com/intl-fr/track/6fqaMyg066xlukvUJWdM2T?si=e030816daaa54812"
     },
     "24": {
       "title": "Douce veille",
