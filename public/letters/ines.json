@@ -1,5 +1,5 @@
 {
-  "name": "Ines Gafanao",
+  "name": "Ines",
   "year": 2026,
   "languages": [
     "fr"
@@ -7,136 +7,186 @@
   "extended": false,
   "days": {
     "1": {
-      "title": "Day 1",
-      "text": "Le merch de Lalila n'était pas disponible pour la blague mais étant une égérie CK, Voici un compromis et un nouvelle essayage",
-      "ticket": {
-        "id": "ck",
-        "label": "Un nouvelle ensemble",
-        "note": "Colis Calvin Klein à ouvrir sans préavis"
-      }
+      "title": "Début du voyage",
+      "text": "\"Pour ce qui est de l'avenir, il ne s'agit pas de le prévoir, mais de le rendre possible.\"",
+      "author": "Antoine de Saint-Exupéry",
+      "spotify": "https://open.spotify.com/intl-fr/track/3it2BvJfyhPEWF3kD2TZJ1?si=04c89e01cbd54dd9",
+      "effects": [ "confetti" ]
     },
     "2": {
-      "title": "Day 2",
-      "text": "Placeholder for Ines, day 2 — replace with the real letter.",
-      "ticket": {
-        "id": "hc",
-        "label": "Hot chocolate",
-        "note": "Cream included, any evening"
-      },
-      "effects": [
-        "confetti"
-      ],
-      "image": "media/shared-placeholder.png"
+      "title": "Magie",
+      "text": "\"Si la journée te demande un sortilège pour tenir le coup, je n'ai pas de baguette magique, mais tu sais que nous sommes là.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/2RBBk0WH9Cyb2d5SCLQrhh?si=20a05de6474d4139"
     },
     "3": {
-      "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter.",
-      "ticket": {
-        "id": "potter",
-        "label": "Une aventure cozy",
-        "note": "Cozy Sticker Ville à récupérer dans le colis Amazon"
-      }
+      "title": "Complicité",
+      "text": "\"Les gens ont des étoiles qui ne sont pas les mêmes. Pour toi, les étoiles seront des amis.\"",
+      "author": "Antoine de Saint-Exupéry",
+      "spotify": "https://open.spotify.com/intl-fr/track/5QDLhrAOJJdNAmCTJ8xMyW?si=be98b489ca5d4228"
     },
     "4": {
-      "title": "Day 4",
-      "text": "Placeholder for day 4 - replace with the real letter."
+      "title": "Action Cocooning",
+      "text": "Pose-toi sous ton plaid devant Harry Potter ou un bon film de Noël avec un truc bien sucré. Tu le mérites largement.",
+      "ticket": {
+        "id": "sweet",
+        "label": "Pause plaid & douceur",
+        "note": "Zéro calorie et zéro culpabilité en décembre"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/6NbfFVZ01Ttvvqmcok8DxL?si=ebabdd917af24bcc"
     },
     "5": {
-      "title": "Day 5",
-      "text": "Placeholder for day 5 - replace with the real letter."
+      "title": "Rires",
+      "text": "\"Rire, c'est risquer de passer pour un fou. Pleurer, c'est risquer de passer pour un sentimental.\"",
+      "author" : "Charlie Chaplin",
+      "spotify": "https://open.spotify.com/intl-fr/track/7qmvLmX9tyaTiBAVNI6YEn?si=2ab84b32f7b44235"
     },
     "6": {
-      "title": "Day 6",
-      "text": "Placeholder for day 6 - replace with the real letter."
+      "title": "Rêves",
+      "text": "\"Garde tes rêves bien au chaud : décembre a cette petite bulle hors du temps où on a le droit de voir grand.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/7hgdb9B70r2GWsbnBMrpcZ?si=72d64bb99299400b"
     },
     "7": {
-      "title": "Day 7",
-      "text": "Placeholder for day 7 - replace with the real letter."
+      "title": "Action Insouciance",
+      "text": "Lâche prise aujourd'hui : zéro prise de tête, juste du réconfort.",
+      "ticket": {
+        "id": "ins",
+        "label": "Un bon pour l'insouciance",
+        "note": "Valable à vie"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/3tP6QKbXvtrxiDI7QwKyUf?si=4545b33aaf4d4cb9"
     },
     "8": {
-      "title": "Day 8",
-      "text": "Placeholder for day 8 - replace with the real letter."
+      "title": "Élan",
+      "text": "\"On garde le rythme, le sourire et la bonne humeur : décembre ne fait que commencer et tu gères comme une cheffe !\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/1mWdTewIgB3gtBM3TOSFhB?si=d119b94ee0a74a86"
     },
     "9": {
-      "title": "Day 9",
-      "text": "Placeholder for day 9 - replace with the real letter."
+      "title": "Voyage dans le temps",
+      "text": "\"Si t'avais voulu piquer la DeLorean pour dormir deux heures de plus ce matin… on signe où ?\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/4zrKN5Sv8JS5mqnbVcsul7?si=f2c8771cdf4649e7"
     },
     "10": {
-      "title": "Day 10",
-      "text": "Placeholder for day 10 - replace with the real letter."
+      "title": "Étoiles",
+      "text": "\"Il faut toujours viser la lune, car même en cas d'échec, on atterrit dans les étoiles.\"",
+      "author": "Oscar Wilde",
+      "spotify": "https://open.spotify.com/intl-fr/track/4Ws314Ylb27BVsvlZOy30C?si=5a2d862ae21e46eb"
     },
     "11": {
-      "title": "Day 11",
-      "text": "Placeholder for day 11 - replace with the real letter."
+      "title": "Temps précieux",
+      "text": "\"Profite à fond des petits moments vrais et lumineux aujourd'hui.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/0ROD1hCVRnNbe4dgK12Foy?si=e50ca4d156d84faa"
     },
     "12": {
-      "title": "Day 12",
-      "text": "Placeholder for day 12 - replace with the real letter.",
+      "title": "Action Poké-Ouverture",
+      "text": "Aujourd'hui on sort les boosters : séance ouverture de deck Pokémon japonais !",
       "ticket": {
-        "id": "walk",
-        "label": "Winter walk",
-        "note": "One walk, snacks provided"
-      }
+        "id": "poke_deck",
+        "label": "Ouverture Deck Pokémon JP",
+        "note": "Chance légendaire garantie"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/38SKB7UfhL6Sd6Joxex5yK?si=d7e97cff5cc6404a"
     },
     "13": {
-      "title": "Day 13",
-      "text": "Placeholder for day 13 - replace with the real letter."
+      "title": "Recharge de PV",
+      "text": "\"Chaque jour est une nouvelle page blanche.\"",
+      "author" : "Auteur Inconnu",
+      "ticket": {
+        "id": "claire",
+        "label": "Bon pour appeler une amie",
+        "note": "Valable pour un appel audio ou vidéo"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/1WPMIgPIBsY0oMhWOTfXXQ?si=8262ea3c20164bfb"
     },
     "14": {
-      "title": "Day 14",
-      "text": "Placeholder for day 14 - replace with the real letter."
+      "title": "Action Réconfort",
+      "text": "Un bon chocolat chaud s'impose pour tenir jusqu'aux vacances.",
+      "ticket": {
+        "id": "hc",
+        "label": "Chocolat Chaud",
+        "note": "All inclusive"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/42hHwiyP5FDn9qVtt3IbYm?si=932d42c451f84208"
     },
     "15": {
-      "title": "Day 15",
-      "text": "Placeholder for day 15 - replace with the real letter."
+      "title": "Humour",
+      "text": "\"Il faut toujours un peu de folie pour faire un pas.\"",
+      "author": "Bienvenue à Gattaca",
+      "spotify": "https://open.spotify.com/intl-fr/track/63eV5hreY9feQP2CmYavpj?si=00ff31edce634f25"
     },
     "16": {
-      "title": "Day 16",
-      "text": "Placeholder for day 16 - replace with the real letter."
+      "title": "L'essentiel",
+      "text": "\"Ne doute jamais de ta valeur : tu fais partie des personnes qui comptent vraiment beaucoup pour moi.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/0jSccBRnhNU4KtACMQPvco?si=2c0eb691cf094fc2"
     },
     "17": {
-      "title": "Day 17",
-      "text": "Placeholder for day 17 - replace with the real letter."
+      "title": "Action Fantaisie",
+      "text": "Chante à tue-tête aujourd'hui, même complètement à côté de la plaque !",
+      "ticket": {
+        "id": "sing",
+        "label": "Chanter sans modération",
+        "note": "Et une Diva est née..."
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/4ZxOuNHhpyOj4gv52MtQpT?si=05757519629640a0"
     },
     "18": {
-      "title": "Day 18",
-      "text": "Placeholder for day 18 - replace with the real letter."
+      "title": "Amitié",
+      "text": "\"Les vraies amitiés résistent au temps, à la distance et aux silences.\"",
+      "author" : "Auteur Inconnu",
+      "spotify": "https://open.spotify.com/intl-fr/track/39kzWAiVPpycdMpr745oPj?si=c9a36e3a9e2b4f1c"
     },
     "19": {
-      "title": "Day 19",
-      "text": "Placeholder for day 19 - replace with the real letter."
+      "title": "Action Cozy Gaming",
+      "text": "On se pose tranquille autour d'une partie de Cozy Sticker Ville !",
+      "ticket": {
+        "id": "cozy_sticker",
+        "label": "Session Cozy Sticker Ville",
+        "note": "Zéro stress, 100% détente"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/5QDLhrAOJJdNAmCTJ8xMyW?si=4de03a50223349ba"
     },
     "20": {
-      "title": "Day 20",
-      "text": "Placeholder for day 20 - replace with the real letter."
+      "title": "Lumière",
+      "text": "\"On approche tout doucement du bout du chemin. Tu ne te rends pas toujours compte de tout le bien que tu apportes autour de toi.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/10SRMwb9EuVS1K9rYsBfHQ?si=bfb11a073b4a47fb"
     },
     "21": {
-      "title": "Day 21",
-      "text": "Placeholder for day 21 - replace with the real letter."
+      "title": "Action Mot Doux",
+      "text": "Glisse un petit mot doux dans une poche de manteau pour faire plaisir.",
+      "ticket": {
+        "id": "forget",
+        "label": "Un mot doux oublié",
+        "note": "Pour l'avenir et sa douceur"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/7hgdb9B70r2GWsbnBMrpcZ?si=224de905b3734058"
     },
     "22": {
-      "title": "Day 22",
-      "text": "Placeholder for day 22 - replace with the real letter."
+      "title": "En mode fête",
+      "text": "\"Plus que quelques dodos avant Noël ! On monte le son, on garde le sourire et on savoure cette ambiance de fin d'année ensemble.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/5TfKoQg9AjmDIWYKFoDqMN?si=0fed830bf41c43df"
     },
     "23": {
-      "title": "Day 23",
-      "text": "Placeholder for day 23 - replace with the real letter.",
+      "title": "Douceur envers soi",
+      "text": "\"C'est normal de ne pas être à bloc tous les jours. Sois douce avec toi-même !\"",
       "effects": [
         "firework"
-      ]
+      ],
+      "spotify": "https://open.spotify.com/intl-fr/track/2bg4wrKSzzdGJmQ6ICiN7c?si=9934d3b08e3f43d5"
     },
     "24": {
-      "title": "Day 24",
-      "text": "Placeholder for day 24 - replace with the real letter.",
+      "title": "Veille de Noël",
+      "text": "\"On est déjà le 24... J'espère que ce soir tu vas pouvoir profiter des tiens et savourer l'instant.\"",
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+    },
+    "25": {
+      "title": "Joyeux Noël",
+      "text": "\"Après le voyage, l'arrivée. Que cette journée soit pleine de chaleur, de rires, de magie et de tout l'amour que tu mérites. Merci d'être une amie aussi précieuse et lumineuse.\"",
+      "author": "Joyeux Noël !",
       "effects": [
         "confetti",
         "bell",
         "firework"
-      ]
-    },
-    "25": {
-      "title": "Day 25",
-      "text": "Placeholder for day 25 (Christmas Day) - replace with the real letter."
+      ],
+      "spotify": "https://open.spotify.com/intl-fr/track/0oPdaY4dXtc3ZsaG17V972?si=754ca4bc1bb7407b"
     }
   }
 }
