@@ -7,155 +7,162 @@
   "extended": false,
   "days": {
     "1": {
-      "title": "Day 1",
-      "text": "Placeholder for day 1 — replace with the real letter.\n\nThis file is the fallback. Any ?user= without its own letters/<user>.json gets this one."
+      "title": "Début du voyage",
+      "text": "\"Le véritable voyage de découverte ne consiste pas à chercher de nouveaux paysages, mais à avoir de nouveaux yeux.\"",
+      "author" : "Marcel Proust",
+      "spotify" : "https://open.spotify.com/intl-fr/track/3it2BvJfyhPEWF3kD2TZJ1?si=04c89e01cbd54dd9",
+      "effects": [ "confetti" ]
     },
     "2": {
-      "title": "Day 2",
-      "text": "Placeholder for day 2 — replace with the real letter.\n\nThe image below is the old Vite starter logo, moved here to prove the media path and BASE_URL prefix resolve on GitHub Pages. Delete it once you have real pictures.",
-      "ticket": {
-        "id": "hc",
-        "label": "Hot chocolate",
-        "note": "Cream included, any evening"
-      },
-      "effects": [
-        "firework",
-        "bell",
-        "confetti"
-      ]
+      "title": "Motivation",
+      "text": "'N'oublie jamais à quel point tu es fort et capable. Tu as tout ce qu'il faut pour réussir ce que tu entreprends !"
     },
     "3": {
-      "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter."
+      "title": "Action",
+      "text": "Prends cinq minutes aujourd'hui rien que pour toi. Respire, souris, et savoure le moment présent."
     },
     "4": {
-      "title": "Day 4",
-      "text": "Placeholder for day 4 - replace with the real letter."
+      "title": "Citation",
+      "text": "Même les miracles prennent un peu de temps.",
+      "author" : "La Marraine la Bonne Fée (Cendrillon)"
     },
     "5": {
-      "title": "Day 5",
-      "text": "Placeholder for day 5 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Il n'y a pas de lieu comme chez soi.\"",
+      "author" : "Le Magicien d'Oz"
     },
     "6": {
-      "title": "Day 6",
-      "text": "Placeholder for day 6 - replace with the real letter."
+      "title": "Rêves",
+      "text": "La persévérance paie. Accroche-toi à tes rêves, ils sont à portée de main. "
     },
     "7": {
-      "title": "Day 7",
-      "text": "Placeholder for day 7 - replace with the real letter."
+      "title": "Action",
+      "text": "Fais quelque chose qui te fait rire aux éclats aujourd'hui. Laisse l'insouciance t'envahir.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/7vQbuQcyTflfCIOu3Uzzya?si=70798e4c798d4b3b",
+      "ticket": {
+        "id": "ins",
+        "label": "Un bon pour l'insouciance",
+        "note": "Valable a vie"
+      }
     },
     "8": {
-      "title": "Day 8",
-      "text": "Placeholder for day 8 - replace with the real letter."
+      "title": "Citation",
+      "text": "Carpe Diem. Profitez du jour présent. Rendez votre vie extraordinaire.",
+      "author" : "Le Cercle des Poètes Disparus"
     },
     "9": {
-      "title": "Day 9",
-      "text": "Placeholder for day 9 - replace with the real letter."
+      "title": "Motivation",
+      "text": "Fais un pas à la fois. Même les petits progrès t'emmènent vers de grandes choses."
     },
     "10": {
-      "title": "Day 10",
-      "text": "Placeholder for day 10 - replace with the real letter."
+      "title": "Action",
+      "text": "Prépare ou déguste une douceur sucrée aujourd'hui, sans aucune culpabilité : c'est décembre, tout est permis !",
+      "ticket": {
+        "id": "sugar",
+        "label": "Un bon pour une douceur",
+        "note": "Zéro calorie en décembre"
+      }
     },
     "11": {
-      "title": "Day 11",
-      "text": "Placeholder for day 11 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"L'imagination est plus importante que la connaissance.\"",
+      "author" : "Albert Einstein"
     },
     "12": {
-      "title": "Day 12",
-      "text": "Placeholder for day 12 - replace with the real letter.",
+      "title": "Action",
+      "text": "Enfile ton manteau et ton écharpe pour une balade au grand air. Le froid rougit les joues mais réchauffe l'esprit !",
       "ticket": {
         "id": "walk",
-        "label": "Winter walk",
-        "note": "One walk, snacks provided"
+        "label": "Balade hivernale",
+        "note": "Une promenade au gré de la douceur"
       }
     },
     "13": {
-      "title": "Day 13",
-      "text": "Placeholder for day 13 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"La vie passe si vite. Si vous ne vous arrêtez pas et regardez autour de vous de temps en temps, vous pourriez la manquer.\"",
+      "author" : "La Folle Journée de Ferris Bueller"
     },
     "14": {
-      "title": "Day 14",
-      "text": "Placeholder for day 14 - replace with the real letter."
+      "title": "Action",
+      "text": "Regarder un film de Noël et boire un chocolat chaud.",
+      "spotify" : "https://open.spotify.com/intl-fr/track/1WA5av9UlqPNOKcaUdWbGM?si=8952716f21ee460d",
+      "ticket": {
+        "id": "hc",
+        "label": "Chocolat Chaud",
+        "note": "All inclusive"
+      }
     },
     "15": {
-      "title": "Day 15",
-      "text": "Placeholder for day 15 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Faites de votre vie un rêve, et de ce rêve une réalité.\"",
+      "author" : "Antoine de Saint-Exupéry"
     },
     "16": {
-      "title": "Day 16",
-      "text": "Placeholder for day 16 - replace with the real letter."
+      "title": "Encouragement",
+      "text": "Ne laisse jamais personne te faire douter de ta valeur."
     },
     "17": {
-      "title": "Day 17",
-      "text": "Placeholder for day 17 - replace with the real letter."
+      "title": "Action",
+      "text": "Chanter une chanson de Noël à tue-tête (même si c'est faux !).",
+      "ticket": {
+        "id": "sing",
+        "label": "Chanter sans modération",
+        "note": "Et une Diva est née..."
+      }
     },
     "18": {
-      "title": "Day 18",
-      "text": "Placeholder for day 18 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Le bonheur ne se trouve pas, il se construit.\"",
+      "author" : "Bouda"
     },
     "19": {
-      "title": "Day 19",
-      "text": "Placeholder for day 19 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Garde la foi. Crois en toi.\"",
+      "author" : "Rocky",
+      "spotify" : "https://open.spotify.com/intl-fr/track/7iXYRR70wewzVYzWScm99j?si=f6dec688dc214a85"
     },
     "20": {
-      "title": "Day 20",
-      "text": "Placeholder for day 20 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.\"",
+      "author" : "Winston Churchill"
     },
     "21": {
-      "title": "Day 21",
-      "text": "Placeholder for day 21 - replace with the real letter."
+      "title": "Action",
+      "text": "Écrire un message positif (Citation, poème, ou mot doux) et le laisser dans une poche de manteau.",
+      "ticket": {
+        "id": "forget",
+        "label": "Un mot doux oublié",
+        "note": "Pour l'avenir et sa douceur"
+      }
     },
     "22": {
-      "title": "Day 22",
-      "text": "Placeholder for day 22 - replace with the real letter."
+      "title": "Citation",
+      "text": "\"Il faut toujours un peu de folie pour faire un pas.\"",
+      "author" : "Bienvenue à Gattaca"
     },
     "23": {
-      "title": "Day 23",
-      "text": "Placeholder for day 23 - replace with the real letter.",
+      "title": "Motivation",
+      "text": "C'est normal de ne pas être au top tous les jours. Sois doux avec toi-même.",
       "effects": [
         "firework"
       ]
     },
     "24": {
       "title": "Day 24",
-      "text": "Placeholder for day 24 - replace with the real letter.",
+      "text": "Le bonheur n'est pas une destination à atteindre, mais une maison où revenir.",
+      "author" : "Auteur Inconnu",
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+    },
+    "25": {
+      "title": "Day 25",
+      "text": "\"Après le voyage, l'arrivée. Que cette journée soit remplie de chaleur, de rires et de tout l'amour que tu mérites. Merci d'être une amie si lumineuse.\"",
+      "author" : "Joyeux Noël !",
+      "spotify" : "https://open.spotify.com/intl-fr/track/0oPdaY4dXtc3ZsaG17V972?si=754ca4bc1bb7407b",
       "effects": [
         "confetti",
         "bell",
         "firework"
       ]
-    },
-    "25": {
-      "title": "Day 25",
-      "text": "Placeholder for day 25 (Christmas Day) - replace with the real letter."
-    },
-    "26": {
-      "title": "Day 26",
-      "text": "Placeholder for day 26 - replace with the real letter."
-    },
-    "27": {
-      "title": "Day 27",
-      "text": "Placeholder for day 27 - replace with the real letter."
-    },
-    "28": {
-      "title": "Day 28",
-      "text": "Placeholder for day 28 - replace with the real letter."
-    },
-    "29": {
-      "title": "Day 29",
-      "text": "Placeholder for day 29 - replace with the real letter."
-    },
-    "30": {
-      "title": "Day 30",
-      "text": "Placeholder for day 30 - replace with the real letter."
-    },
-    "31": {
-      "title": "Day 31",
-      "text": "Placeholder for day 31 - replace with the real letter."
-    },
-    "32": {
-      "title": "Day 32",
-      "text": "Placeholder for day 32, which is 1 January of next year - the extra day an extended calendar gets. Replace with the real letter."
     }
   }
 }
