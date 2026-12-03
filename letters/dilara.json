@@ -8,11 +8,11 @@
   "days": {
     "1": {
       "title": "Day 1",
-      "text": "Placeholder for Dilara, day 1 — replace with the real letter."
+      "text": "Kicking off the month with fresh energy. You bring a rare spark into every room you walk into—here is to a bright run through December."
     },
     "2": {
       "title": "Day 2",
-      "text": "Placeholder for Dilara, day 2 — replace with the real letter.",
+      "text": "Nothing beats a warm cup when the air turns crisp—whether it is a steaming glass of çay or a rich hot chocolate. Take a slow moment for yourself.",
       "ticket": {
         "id": "hc",
         "label": "Hot chocolate",
@@ -25,43 +25,43 @@
     },
     "3": {
       "title": "Day 3",
-      "text": "Placeholder for day 3 - replace with the real letter."
+      "text": "Sharp mind, vivid energy, and effortless style. Keep doing things your way—it clearly works."
     },
     "4": {
       "title": "Day 4",
-      "text": "Placeholder for day 4 - replace with the real letter."
+      "text": "A good Turkish coffee takes patience and gives back real character. Give yourself space today without rushing the process."
     },
     "5": {
       "title": "Day 5",
-      "text": "Placeholder for day 5 - replace with the real letter."
+      "text": "Halfway through the first week already. Even on busy days, your sense of humor and liveliness change the whole mood."
     },
     "6": {
       "title": "Day 6",
-      "text": "Placeholder for day 6 - replace with the real letter."
+      "text": "Treat yourself to something sweet today—a piece of baklava, lokum, or whatever hits the spot. Good taste is non-negotiable."
     },
     "7": {
       "title": "Day 7",
-      "text": "Placeholder for day 7 - replace with the real letter."
+      "text": "Sunday reset: step back, breathe, and let your curiosity lead. Great ideas usually show up when you stop forcing them."
     },
     "8": {
       "title": "Day 8",
-      "text": "Placeholder for day 8 - replace with the real letter."
+      "text": "There is something magnetic about people who know what they want and still laugh easily. Never lose that edge."
     },
     "9": {
       "title": "Day 9",
-      "text": "Placeholder for day 9 - replace with the real letter."
+      "text": "Like the breeze crossing the Bosphorus between two worlds, you have a natural way of connecting ideas and people."
     },
     "10": {
       "title": "Day 10",
-      "text": "Placeholder for day 10 - replace with the real letter."
+      "text": "Ten days in. You make big ambition look light and effortless—which is an underrated superpower."
     },
     "11": {
       "title": "Day 11",
-      "text": "Placeholder for day 11 - replace with the real letter."
+      "text": "Put on a track that makes you move or smile before you even finish your morning drink. High energy is contagious."
     },
     "12": {
       "title": "Day 12",
-      "text": "Placeholder for day 12 - replace with the real letter.",
+      "text": "Bundle up for a brisk walk outside and clear your head. Fresh winter air pairs well with good company and snacks.",
       "ticket": {
         "id": "walk",
         "label": "Winter walk",
@@ -70,54 +70,54 @@
     },
     "13": {
       "title": "Day 13",
-      "text": "Placeholder for day 13 - replace with the real letter."
+      "text": "Brilliant minds don't stay inside the lines all day. Follow whatever rabbit hole or project catches your eye today."
     },
     "14": {
       "title": "Day 14",
-      "text": "Placeholder for day 14 - replace with the real letter."
+      "text": "Past the two-week mark. Take a quick victory lap for every small win you have stacked up this month."
     },
     "15": {
       "title": "Day 15",
-      "text": "Placeholder for day 15 - replace with the real letter."
+      "text": "Warmth isn't just about weather—it's in a genuine laugh, a sharp comeback, and showing up fully. You have plenty of all three."
     },
     "16": {
       "title": "Day 16",
-      "text": "Placeholder for day 16 - replace with the real letter."
+      "text": "Pour another glass of tea, put your phone face down for twenty minutes, and enjoy a quiet pocket of calm."
     },
     "17": {
       "title": "Day 17",
-      "text": "Placeholder for day 17 - replace with the real letter."
+      "text": "You bring real color to winter days. Anyone lucky enough to cross your orbit gets a front-row seat to good energy."
     },
     "18": {
       "title": "Day 18",
-      "text": "Placeholder for day 18 - replace with the real letter."
+      "text": "Keep your standards high and your playlist louder. Today is a solid day to back your own instincts."
     },
     "19": {
       "title": "Day 19",
-      "text": "Placeholder for day 19 - replace with the real letter."
+      "text": "Stories, late talks, or spontaneous plans—the best moments rarely come from a rigid checklist."
     },
     "20": {
       "title": "Day 20",
-      "text": "Placeholder for day 20 - replace with the real letter."
+      "text": "Five days to Christmas. Stay sharp, stay playful, and don't let anyone dull your shine."
     },
     "21": {
       "title": "Day 21",
-      "text": "Placeholder for day 21 - replace with the real letter."
+      "text": "Winter solstice energy: shorter days, brighter sparks. You always seem to find the lively side of things."
     },
     "22": {
       "title": "Day 22",
-      "text": "Placeholder for day 22 - replace with the real letter."
+      "text": "A little bold confidence goes a long way. Step into whatever is on your plate today like you own the room."
     },
     "23": {
       "title": "Day 23",
-      "text": "Placeholder for day 23 - replace with the real letter.",
+      "text": "Almost at the holidays. Celebrate how much ground you've covered—with style, wit, and zero apologies.",
       "effects": [
         "firework"
       ]
     },
     "24": {
       "title": "Day 24",
-      "text": "Placeholder for day 24 - replace with the real letter.",
+      "text": "Christmas Eve night: good food, lively company, and plenty of reasons to raise a glass.",
       "effects": [
         "confetti",
         "bell",
@@ -126,35 +126,35 @@
     },
     "25": {
       "title": "Day 25",
-      "text": "Placeholder for day 25 (Christmas Day) - replace with the real letter."
+      "text": "Merry Christmas! Wishing you a day full of warmth, good table talk, real laughs, and moments that feel genuinely bright."
     },
     "26": {
       "title": "Day 26",
-      "text": "Placeholder for day 26 - replace with the real letter."
+      "text": "Post-holiday slow gear. Keep the cozy vibe going, snack guilt-free, and take things at an easy pace."
     },
     "27": {
       "title": "Sicaklik",
-      "text": "Placeholder for day 27 - replace with the real letter."
+      "text": "A little warmth in the middle of winter—whether from a cozy room, a hot drink, or the good vibes you naturally bring around you."
     },
     "28": {
       "title": "Day 28",
-      "text": "Placeholder for day 28 - replace with the real letter."
+      "text": "The final stretch of the year is right ahead. Still full of life, still sharp, still moving forward."
     },
     "29": {
       "title": "Day 29",
-      "text": "Placeholder for day 29 - replace with the real letter."
+      "text": "Look back at the year with pride: you've grown, adapted, and kept your spirit intact through all of it."
     },
     "30": {
       "title": "Geri sayim",
-      "text": "Placeholder for day 30 - replace with the real letter."
+      "text": "The countdown is officially on. Keep the energy up—the year is closing out on a strong note."
     },
     "31": {
       "title": "Yilbasi Gecesi",
-      "text": "Placeholder for day 31 - replace with the real letter."
+      "text": "Happy Yılbaşı! Here's to a night full of music, fireworks, laughs, and stepping into midnight with major good energy."
     },
     "32": {
       "title": "Yeni Bir Baslangic",
-      "text": "Placeholder for day 32, which is 1 January of next year - the extra day an extended calendar gets. Replace with the real letter."
+      "text": "January 1st—a clean slate and a brand-new chapter. Wishing you a bold, bright, and exciting year ahead, Dilara."
     }
   }
 }
