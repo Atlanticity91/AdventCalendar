@@ -1,0 +1,167 @@
+{
+  "name": "Titi & Co.",
+  "year": 2026,
+  "languages": [
+    "fr"
+  ],
+  "extended": false,
+  "days": {
+    "1": {
+      "title": "Début du voyage",
+      "text": "\"Le véritable voyage de découverte ne consiste pas à chercher de nouveaux paysages, mais à avoir de nouveaux yeux.\"",
+      "author": "Marcel Proust",
+      "effects": [ "confetti" ],
+      "spotify": "https://open.spotify.com/intl-fr/track/3it2BvJfyhPEWF3kD2TZJ1?si=04c89e01cbd54dd9"
+    },
+    "2": {
+      "title": "Complicité",
+      "text": "N'oublie jamais à quel point vous formez une belle équipe. Ensemble, vous avez tout ce qu'il faut pour traverser et réussir ce que vous entreprenez !"
+    },
+    "3": {
+      "title": "Douceur",
+      "text": "Prenez cinq minutes aujourd'hui pour poser vos téléphones, respirer, vous sourire et savourer le calme de l'instant."
+    },
+    "4": {
+      "title": "Action à deux",
+      "text": "Préparez ou partagez une douceur sucrée aujourd'hui, sans aucune culpabilité : en décembre, les plaisirs comptent double !",
+      "ticket": {
+        "id": "sweet",
+        "label": "Pause gourmande à deux",
+        "note": "Zéro calorie en décembre"
+      }
+    },
+    "5": {
+      "title": "Citation",
+      "text": "\"Il n'y a pas de lieu comme chez soi.\"",
+      "author": "Le Magicien d'Oz"
+    },
+    "6": {
+      "title": "Rêves",
+      "text": "La persévérance paie. Accrochez-vous à vos rêves et à vos projets à deux, ils sont à portée de main."
+    },
+    "7": {
+      "title": "Action",
+      "text": "Faites quelque chose qui vous fait rire aux éclats aujourd'hui. Laissez l'insouciance vous envahir.",
+      "ticket": {
+        "id": "ins",
+        "label": "Un bon pour l'insouciance",
+        "note": "Valable à vie"
+      }
+    },
+    "8": {
+      "title": "Citation",
+      "text": "Carpe Diem. Profitez du jour présent. Rendez votre vie extraordinaire.",
+      "author": "Le Cercle des Poètes Disparus"
+    },
+    "9": {
+      "title": "Élan",
+      "text": "Faites un pas à la fois. Même les petits moments partagés et les petits progrès vous emmènent vers de grandes choses."
+    },
+    "10": {
+      "title": "Citation",
+      "text": "Même les miracles prennent un peu de temps.",
+      "author": "La Marraine la Bonne Fée (Cendrillon)"
+    },
+    "11": {
+      "title": "Citation",
+      "text": "\"L'imagination est plus importante que la connaissance.\"",
+      "author": "Albert Einstein"
+    },
+    "12": {
+      "title": "Action",
+      "text": "Enfilez manteaux et écharpes pour une sortie au grand air à deux. Le froid rougit les joues mais réchauffe les cœurs !",
+      "ticket": {
+        "id": "walk",
+        "label": "Balade hivernale",
+        "note": "Une promenade au gré de la douceur"
+      }
+    },
+    "13": {
+      "title": "Citation",
+      "text": "\"La vie passe si vite. Si vous ne vous arrêtez pas et regardez autour de vous de temps en temps, vous pourriez la manquer.\"",
+      "author": "La Folle Journée de Ferris Bueller"
+    },
+    "14": {
+      "title": "Action",
+      "text": "Glissez-vous sous un plaid pour regarder un film de Noël et boire un chocolat chaud tous les deux.",
+      "ticket": {
+        "id": "hc",
+        "label": "Chocolat Chaud",
+        "note": "All inclusive"
+      },
+      "spotify": "https://open.spotify.com/intl-fr/track/1WA5av9UlqPNOKcaUdWbGM?si=8952716f21ee460d"
+    },
+    "15": {
+      "title": "Citation",
+      "text": "\"Faites de votre vie un rêve, et de ce rêve une réalité.\"",
+      "author": "Antoine de Saint-Exupéry"
+    },
+    "16": {
+      "title": "Encouragement",
+      "text": "Ne laissez jamais personne ni le rythme du quotidien faire douter de votre valeur et de votre force."
+    },
+    "17": {
+      "title": "Action",
+      "text": "Chantez une chanson de Noël à tue-tête dans le salon ou en voiture (même si c'est faux !).",
+      "ticket": {
+        "id": "sing",
+        "label": "Chanter sans modération",
+        "note": "Et un duo de choc est né..."
+      }
+    },
+    "18": {
+      "title": "Citation",
+      "text": "\"Le bonheur ne se trouve pas, il se construit.\"",
+      "author": "Bouddha"
+    },
+    "19": {
+      "title": "Citation",
+      "text": "\"Garde la foi. Crois en toi.\"",
+      "author": "Rocky",
+      "spotify": "https://open.spotify.com/intl-fr/track/7iXYRR70wewzVYzWScm99j?si=f6dec688dc214a85"
+    },
+    "20": {
+      "title": "Citation",
+      "text": "\"Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.\"",
+      "author": "Winston Churchill"
+    },
+    "21": {
+      "title": "Action",
+      "text": "Écris un message positif (citation, poème ou mot doux) et glisse-le dans la poche du manteau de l'autre.",
+      "ticket": {
+        "id": "forget",
+        "label": "Un mot doux oublié",
+        "note": "Pour l'avenir et sa douceur"
+      }
+    },
+    "22": {
+      "title": "Citation",
+      "text": "\"Il faut toujours un peu de folie pour faire un pas.\"",
+      "author": "Bienvenue à Gattaca"
+    },
+    "23": {
+      "title": "Bienveillance",
+      "text": "C'est normal de ne pas être au top tous les jours. Soyez doux avec vous-mêmes et l'un envers l'autre.",
+      "effects": [
+        "firework"
+      ]
+    },
+    "24": {
+      "title": "Veille de fête",
+      "text": "Le bonheur n'est pas une destination à atteindre, mais une maison où revenir.",
+      "author": "Auteur Inconnu",
+      "spotify": "https://open.spotify.com/intl-fr/track/5FHMtswRpmTObVb9wnZWga?si=a0ee59f2c7d142d4"
+    },
+    "25": {
+      "title": "Joyeux Noël",
+      "text": "\"Après le voyage, l'arrivée. Que cette journée soit remplie de chaleur, de rires et de tout l'amour que vous méritez. Merci d'être un duo si lumineux.\"",
+      "author": "Joyeux Noël à tous les deux !",
+      "effects": [
+        "confetti",
+        "bell",
+        "firework"
+      ],
+      "spotify": "https://open.spotify.com/intl-fr/track/0oPdaY4dXtc3ZsaG17V972?si=754ca4bc1bb7407b"
+    }
+  }
+}
