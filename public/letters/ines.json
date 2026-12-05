@@ -79,6 +79,7 @@
     "12": {
       "title": "Action Poké-Ouverture",
       "text": "Aujourd'hui on sort les boosters : séance ouverture de deck Pokémon japonais !",
+      "author" : "La lettre interdite",
       "ticket": {
         "id": "poke_deck",
         "label": "Ouverture Deck Pokémon JP",
@@ -137,6 +138,7 @@
     "19": {
       "title": "Action Cozy Gaming",
       "text": "On se pose tranquille autour d'une partie de Cozy Sticker Ville !",
+      "author" : "Amazon & co.",
       "ticket": {
         "id": "cozy_sticker",
         "label": "Session Cozy Sticker Ville",
