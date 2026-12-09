@@ -77,15 +77,15 @@
       "spotify": "https://open.spotify.com/intl-fr/track/0ROD1hCVRnNbe4dgK12Foy?si=e50ca4d156d84faa"
     },
     "12": {
-      "title": "Action Poké-Ouverture",
-      "text": "Aujourd'hui on sort les boosters : séance ouverture de deck Pokémon japonais !",
-      "author" : "La lettre interdite",
+      "title": "Action Cozy Gaming",
+      "text": "On se pose tranquille autour d'une partie de Cozy Sticker Ville !",
+      "author" : "Amazon & co.",
       "ticket": {
-        "id": "poke_deck",
-        "label": "Ouverture Deck Pokémon JP",
-        "note": "Chance légendaire garantie"
+        "id": "cozy_sticker",
+        "label": "Session Cozy Sticker Ville",
+        "note": "Zéro stress, 100% détente"
       },
-      "spotify": "https://open.spotify.com/intl-fr/track/38SKB7UfhL6Sd6Joxex5yK?si=d7e97cff5cc6404a"
+      "spotify": "https://open.spotify.com/intl-fr/track/5QDLhrAOJJdNAmCTJ8xMyW?si=4de03a50223349ba"
     },
     "13": {
       "title": "Recharge de PV",
@@ -136,15 +136,15 @@
       "spotify": "https://open.spotify.com/intl-fr/track/39kzWAiVPpycdMpr745oPj?si=c9a36e3a9e2b4f1c"
     },
     "19": {
-      "title": "Action Cozy Gaming",
-      "text": "On se pose tranquille autour d'une partie de Cozy Sticker Ville !",
-      "author" : "Amazon & co.",
+      "title": "Action Poké-Ouverture",
+      "text": "Aujourd'hui on sort les boosters : séance ouverture de deck Pokémon japonais !",
+      "author" : "La lettre interdite",
       "ticket": {
-        "id": "cozy_sticker",
-        "label": "Session Cozy Sticker Ville",
-        "note": "Zéro stress, 100% détente"
+        "id": "poke_deck",
+        "label": "Ouverture Deck Pokémon JP",
+        "note": "Chance légendaire garantie"
       },
-      "spotify": "https://open.spotify.com/intl-fr/track/5QDLhrAOJJdNAmCTJ8xMyW?si=4de03a50223349ba"
+      "spotify": "https://open.spotify.com/intl-fr/track/38SKB7UfhL6Sd6Joxex5yK?si=d7e97cff5cc6404a"
     },
     "20": {
       "title": "Lumière",
